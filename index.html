@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nós</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HOME -->
+  <div id="home" class="screen active">
+    <h1>Nós</h1>
+    <p id="contador"></p>
+
+    <div class="card" onclick="irGaleria()">
+      <img src="foto-capa.jpg">
+      <div class="overlay">nossos momentos</div>
+    </div>
+  </div>
+
+  <!-- GALERIA -->
+  <div id="galeria" class="screen">
+    <div class="top">
+      <button onclick="voltar()">←</button>
+      <h2>momentos</h2>
+    </div>
+
+    <div class="gallery">
+      <img src="foto1.jpg">
+      <img src="foto2.jpg">
+      <img src="foto3.jpg">
+      <img src="foto4.jpg">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
